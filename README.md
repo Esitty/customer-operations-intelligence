@@ -232,7 +232,7 @@ Based in Berlin, Germany
 
 Seven years managing supply chains, logistics operations, and cross-functional performance reviews across multiple industries. Now applying that operational thinking to data and building analyses that connect what the numbers say to what businesses should do about it.
 
-*Open to Operations & BI/Data Analyst roles.*
+
 
 ---
 

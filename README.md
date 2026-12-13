@@ -3,7 +3,7 @@
 
 ---
 
-Having spent seven years in operations watching businesses make decisions from gut feeling when the data was sitting right there.
+Having spent several years in operations watching businesses make decisions from gut feeling when the data was sitting right there.
 
 This project is my answer to one question a business owner asked me during a conversation: *"After all your analysis, what does poor service actually cost a business?"*
 
@@ -230,7 +230,7 @@ The UCI Online Retail II dataset provided the transactional foundation. The synt
 BI Analyst | Operations Background | MSc Data Analytics  
 Based in Berlin, Germany
 
-Seven years managing supply chains, logistics operations, and cross-functional performance reviews across multiple industries. Now applying that operational thinking to data and building analyses that connect what the numbers say to what businesses should do about it.
+Several years managing supply chains, logistics operations, and cross-functional performance reviews across multiple industries. Now applying that operational thinking to data and building analyses that connect what the numbers say to what businesses should do about it.
 
 
 
